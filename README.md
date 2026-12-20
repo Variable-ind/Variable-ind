@@ -10,11 +10,11 @@ I code and make projects for fun and post them on [My Itch.io page](https://vari
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled issue [#3535](https://github.com/Matlan1/localm/issues/3535) in [Matlan1/localm](https://github.com/Matlan1/localm)
-2. ❗ Opened issue [#3535](https://github.com/Matlan1/localm/issues/3535) in [Matlan1/localm](https://github.com/Matlan1/localm)
-3. 🗣 Commented on [#1692](https://github.com/Orama-Interactive/Pixelorama/issues/1692#issuecomment-7854145707) in [Orama-Interactive/Pixelorama](https://github.com/Orama-Interactive/Pixelorama)
-4. 🗣 Commented on [#3488](https://github.com/Matlan1/localm/issues/3488#issuecomment-7733373608) in [Matlan1/localm](https://github.com/Matlan1/localm)
-5. 🗣 Commented on [#3488](https://github.com/Matlan1/localm/issues/3488#issuecomment-7712611158) in [Matlan1/localm](https://github.com/Matlan1/localm)
+1. 🗣 Commented on [#3535](https://github.com/Matlan1/localm/issues/3535#issuecomment-7894234212) in [Matlan1/localm](https://github.com/Matlan1/localm)
+2. 🔒 Closed issue [#3535](https://github.com/Matlan1/localm/issues/3535) in [Matlan1/localm](https://github.com/Matlan1/localm)
+3. ℹ️ Labeled issue [#3535](https://github.com/Matlan1/localm/issues/3535) in [Matlan1/localm](https://github.com/Matlan1/localm)
+4. ❗ Opened issue [#3535](https://github.com/Matlan1/localm/issues/3535) in [Matlan1/localm](https://github.com/Matlan1/localm)
+5. 🗣 Commented on [#1692](https://github.com/Orama-Interactive/Pixelorama/issues/1692#issuecomment-7854145707) in [Orama-Interactive/Pixelorama](https://github.com/Orama-Interactive/Pixelorama)
 <!--END_SECTION:activity-->
 
 <!--
